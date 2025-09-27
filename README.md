@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @JoeSherif97
 - 👀 I’m interested in Podcasting, poet, graphic design, coding, reading, anime, and all sort of things
-- 🌱 I’m currently learning Winform/C#
+- 🌱 I’m currently learning PowerShell
 - 💞️ I’m looking to collaborate on nothing really 😅
 - 📫 How to reach me here or dm me on Instagram or just send me a mail
 - 😄 Pronouns: don't use those but if necessary Pronouns= NULL;
