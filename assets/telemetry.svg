@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace"><rect x="0.5" y="0.5" width="899" height="229" rx="10" fill="#ffffff" stroke="#d0d7de"/><circle cx="20" cy="18" r="5" fill="#ff5f56"/><circle cx="36" cy="18" r="5" fill="#ffbd2e"/><circle cx="52" cy="18" r="5" fill="#27c93f"/><text x="72" y="22" fill="#656d76" font-size="12">htop --telemetry</text><line x1="0" y1="36" x2="900" y2="36" stroke="#d0d7de"/><text x="24" y="80" fill="#656d76" font-size="14">memory forensics</text><rect x="200" y="68" width="20" height="14" rx="3" fill="#0969da"><animate attributeName="width" values="20;380;20" dur="3.0s" repeatCount="indefinite"/></rect><text x="24" y="116" fill="#656d76" font-size="14">log analysis</text><rect x="200" y="104" width="20" height="14" rx="3" fill="#0969da"><animate attributeName="width" values="20;300;20" dur="3.6s" repeatCount="indefinite"/></rect><text x="24" y="152" fill="#656d76" font-size="14">threat hunting</text><rect x="200" y="140" width="20" height="14" rx="3" fill="#0969da"><animate attributeName="width" values="20;340;20" dur="4.2s" repeatCount="indefinite"/></rect><text x="24" y="188" fill="#656d76" font-size="14">ai tooling</text><rect x="200" y="176" width="20" height="14" rx="3" fill="#0969da"><animate attributeName="width" values="20;260;20" dur="4.8s" repeatCount="indefinite"/></rect></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace">
+<rect x="0.5" y="0.5" width="899" height="229" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="20" cy="18" r="5" fill="#ff5f56"/><circle cx="36" cy="18" r="5" fill="#ffbd2e"/><circle cx="52" cy="18" r="5" fill="#27c93f"/>
+<text x="72" y="22" fill="#656d76" font-size="12">wireshark ~ packet flow</text>
+<line x1="0" y1="36" x2="900" y2="36" stroke="#d0d7de"/>
+<g fill="none" stroke="#d0d7de" stroke-width="1.5">
+<rect x="30" y="80" width="150" height="70" rx="8"/>
+<rect x="375" y="80" width="150" height="70" rx="8"/>
+<rect x="720" y="80" width="150" height="70" rx="8"/>
+<line x1="180" y1="115" x2="375" y2="115" stroke-dasharray="4 4"/>
+<line x1="525" y1="115" x2="720" y2="115" stroke-dasharray="4 4"/>
+</g>
+<text x="48" y="112" font-size="14" fill="#1f2328">workstation</text>
+<text x="48" y="132" font-size="12" fill="#656d76">10.0.0.14</text>
+<text x="402" y="112" font-size="14" fill="#1f2328">firewall</text>
+<text x="394" y="132" font-size="12" fill="#656d76">IDS inspecting</text>
+<text x="752" y="112" font-size="14" fill="#1f2328">SIEM</text>
+<text x="738" y="132" font-size="12" fill="#656d76">ingesting logs</text>
+<text x="200" y="104" font-size="11" fill="#656d76">TCP 443</text>
+<text x="545" y="104" font-size="11" fill="#656d76">syslog 514</text>
+<text x="196" y="146" font-size="11" fill="#cf222e">[!] beacon flagged</text>
+<circle r="4" fill="#0969da"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M180,115 L375,115"/></circle>
+<circle r="4" fill="#0969da"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M180,115 L375,115"/></circle>
+<circle r="4" fill="#0969da"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M180,115 L375,115"/></circle>
+<circle r="5" fill="#cf222e"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M180,115 L375,115"/></circle>
+<circle r="4" fill="#0969da"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M525,115 L720,115"/></circle>
+<circle r="4" fill="#0969da"><animateMotion dur="2.4s" begin="2.0s" repeatCount="indefinite" path="M525,115 L720,115"/></circle>
+<circle r="5" fill="#cf222e"><animateMotion dur="2.4s" begin="2.4s" repeatCount="indefinite" path="M525,115 L720,115"/></circle>
+<text x="24" y="200" font-size="12" fill="#656d76">tail -f flow.log  ·  0 dropped  ·  1 flagged</text>
+</svg>
